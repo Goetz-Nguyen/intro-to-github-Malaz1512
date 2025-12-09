@@ -1,22 +1,22 @@
 # Student Profile
 
 ## Basic Information
-- **Name:** [Your full name]
-- **Username:** [Your GitHub username]
-- **Email:** [Your school email]
+- **Name:** Malaz Nakaweh
+- **Username:** Malaz1512
+- **Email:** malazimad2008@gmail.com
 
 ## About Me
-- **Major/Program:** [Your major]
-- **Year:** [Freshman/Sophomore/Junior/Senior]
-- **Interests:** [What are you interested in learning?]
+- **Major/Program:** Computer Science
+- **Year:** Senior
+- **Interests:** Learning Assembly code.
 
 ## Experience
-- **Programming Languages I've Used:** [List any, or write "None yet!"]
-- **Why I'm Taking This Course:** [Your reason]
+- **Programming Languages I've Used:** Python, Java, C#, C++, Godot, Ruby
+- **Why I'm Taking This Course:** To further expand my python organization skills.
 
 ## Goals
-- **What I Want to Learn:** [What do you hope to get from this class?]
-- **Career Interests:** [What field are you interested in?]
+- **What I Want to Learn:** I want to be able to make my code more organized.
+- **Career Interests:** Computer Science/Software Engineering
 
 ## Fun Fact
-[Share something interesting about yourself!]
+I have unlocked EVO MegaKnight Clash Royale, I also once won using 1.6 Hog Cycle.
